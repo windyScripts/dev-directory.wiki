@@ -23,7 +23,7 @@ This page includes some guidelines when using GitHub in a team setting. They are
 * Assign yourself an issue if you are working on it
 * Generally, avoid assigning issues to people until the issue is available (i.e. unblocked by other issues).
   * The exception here is if there is a specific person who needs to work on a particular task
-* We'd like to aim for a 7-day cycle time for issues - meaning, 
+* We'd like to aim for a 7-day cycle time for issues - meaning, from start to merge ideally each issue takes 7 days or less.
 * Be proactive and communicative about the status of your issue - via Discord or on the issue itself.
 * It's okay to un-assign yourself from a ticket if you no longer have the bandwidth! It will not prevent you from taking on work in the future 😄 
 
