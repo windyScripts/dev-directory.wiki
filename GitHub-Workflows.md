@@ -21,6 +21,7 @@ This page includes some guidelines when using GitHub in a team setting. They are
 ## Issue Assignment
 
 * Assign yourself an issue if you are working on it
+* Be assigned to a single issue at a time, unless an issue is blocked mid-development!
 * Generally, avoid assigning issues to people until the issue is available (i.e. unblocked by other issues).
   * The exception here is if there is a specific person who needs to work on a particular task
 * We'd like to aim for a 7-day cycle time for issues - meaning, from start to merge ideally each issue takes 7 days or less.
