@@ -8,6 +8,8 @@ Coordination for this project happens in the [discord thread](https://discord.co
 
 If you're interested in joining, just give @timmyichen a holler on Discord or make an issue here. Discord is the preferred method of communication for joining. GitHub is preferred for things that we want to have a record of later, or refer to in PRs.
 
+To join, just indicate interest in the discord channel, and leave your GitHub username so Tim can add you to the GitHub repo as a collaborator. That's about it!
+
 ## Technology Stack
 
 TypeScript is used throughout the stack.
