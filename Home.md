@@ -17,14 +17,19 @@ TypeScript is used throughout the stack.
 Frontend:
 * [React](https://reactjs.org/)
 * [Material UI](https://mui.com/)
+* [TailwindCSS](https://tailwindcss.com/)
 
 Backend:
 * [Node](https://nodejs.org/en/)
 * [Express](https://expressjs.com/)
 * [Next.js](https://nextjs.org/) for SSR
-* [Postgresql](https://www.postgresql.org/) with [Sequelize](https://sequelize.org/) as an ORM
+* [PostgreSQL](https://www.postgresql.org/) with [Sequelize](https://sequelize.org/) as an ORM
 
 Developer Experience:
-* [Eslint](https://eslint.org/) for style enforcement
+* [ESLint](https://eslint.org/) for style enforcement
 * [Docker](https://www.docker.com/) for ease of local setup
 * [Heroku](https://heroku.com/) for deployment
+
+Testing
+* [Jest](https://jestjs.io/) for unit and acceptance testing
+* [Cypress](https://www.cypress.io/) for frontend/end-to-end testing
