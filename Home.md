@@ -1,4 +1,4 @@
-Hello, and welcome to Dev Directory! This is a service built by 100devs, for members of of the 100devs Discord server, aiming to allow members to connect with each other and find services
+Hello, and welcome to Dev Directory! This is a service built by 100devs, for members of of the 100devs Discord server, aiming to allow members to connect with each other and find people with similar skills/interests, mentors, mentees, or just others to pair program with.
 
 ## Communication Channels
 
